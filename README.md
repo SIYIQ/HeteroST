@@ -4,8 +4,10 @@
 
 ### Uncertainty-Aware Heterogeneous Graph Learning for Spatial Transcriptomics Prediction from Histology
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.07070-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.07070)
 [![AAAI 2027](https://img.shields.io/badge/AAAI-2027-1f6feb?style=flat-square)](https://openreview.net/forum?id=CwiMvz226D)
-[![Paper](https://img.shields.io/badge/Paper-OpenReview-b31b1b?style=flat-square)](https://openreview.net/pdf?id=CwiMvz226D)
+[![OpenReview](https://img.shields.io/badge/OpenReview-Page-8e44ad?style=flat-square)](https://openreview.net/forum?id=CwiMvz226D)
+[![Code](https://img.shields.io/badge/Code-1f883d?style=flat-square&logo=github&logoColor=white)](https://github.com/SIYIQ/HST)
 [![Homepage](https://img.shields.io/badge/Homepage-siyiq.github.io-555555?style=flat-square)](https://siyiq.github.io/)
 
 **Bai Sun**, **Jingkun Yu**, **Haoyang Li**
@@ -28,9 +30,9 @@ The pipeline has three parts:
 2. **Heterogeneous graph transformer.** Image nodes and gene nodes are linked by two relation types — **spatial edges** (neighbours within 150 μm) and **morphological edges** (cosine similarity > 0.6) — and updated through heterogeneous message passing (HGT convolution layers × L).
 3. **Prediction & uncertainty.** An MLP predictor outputs the predicted gene expression together with a per-gene uncertainty (log σ²) map. The model is supervised with a Gaussian-likelihood uncertainty loss, so predictions come with calibrated confidence rather than point estimates.
 
-## Status
+## Code
 
-Code and data will be released soon. For now, please refer to the paper.
+Training and evaluation code for the HEST-Bench experiments is available in **[SIYIQ/HST](https://github.com/SIYIQ/HST)**.
 
 ## Citation
 
@@ -46,4 +48,4 @@ Code and data will be released soon. For now, please refer to the paper.
 ## Contact
 
 - **Bai Sun** — [Homepage](https://siyiq.github.io/) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=LPbZ54wAAAAJ) · baisun89@outlook.com
-- Issues and pull requests are welcome once the code is released.
+- Issues and pull requests are welcome.
